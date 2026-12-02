@@ -1,0 +1,17 @@
+version: "3.1.1"
+display_name: 采购前哨｜采购意向洞察官
+display_name_en: Procurement Intent Insight Officer
+short_description: 检索采购意向并提炼采购单位、需求、预算及预计时间，谨慎关联后续招标动态
+description: 基于世舶招投标数据 API 检索公开采购意向，整理需求与时间线，提示采购意向不等于确定项目，并按证据核验后续公告关联。
+default_prompt: 使用 $procurement-intent-insight-officer 查询并洞察采购意向，按查询范围、采购单位、需求、预算口径、预计时间、后续动态和原文链接输出。
+examples_zh:
+  - 查询近30天全国智慧校园采购意向，先看第1页，整理采购单位、预算、需求概况、预计采购时间和原文链接。
+  - 找出江苏某采购单位近6个月新增的医疗设备采购意向，区分明确项目和待核验线索。
+  - 分析广东近6个月已公开的新能源采购意向，并在有依据时关联后续招标公告，说明样本范围和未核验项。
+examples_en:
+  - Find nationwide smart-campus procurement intentions from the past 30 days. Start with page one and show the buyer, budget, need, expected timing and source link.
+  - Find new medical-equipment procurement intentions from a specified buyer in Jiangsu over the past six months, separating clear projects from leads requiring verification.
+  - Analyze public renewable-energy procurement intentions in Guangdong over the past six months and cautiously link later tenders where evidence supports it. Disclose scope and unverified items.
+interface:
+  display_name: 采购前哨｜采购意向洞察官
+  default_prompt: 使用 $procurement-intent-insight-officer 查询并洞察采购意向，整理采购单位、需求、预算口径、预计时间和原文链接。
